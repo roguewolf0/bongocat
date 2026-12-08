@@ -75,7 +75,7 @@ export function HeroSection({ onBrowseClick, onSelectFeatured }: HeroSectionProp
                 key={art.id}
                 type="button"
                 onClick={() => (onSelectFeatured ? onSelectFeatured(art.id) : onBrowseClick())}
-                aria-label={`Inspect ${art.title} (#${art.paddedId})`}
+                aria-label={`Inspect BongoCat #${art.paddedId}`}
                 className="group relative aspect-square rounded-2xl border-2 border-zinc-900 overflow-hidden bg-zinc-100 shadow-[4px_4px_0px_#18181B] hover:-translate-y-1 hover:shadow-[6px_6px_0px_#18181B] active:translate-y-0 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5E5B]"
               >
                 {!hasError ? (
@@ -89,7 +89,6 @@ export function HeroSection({ onBrowseClick, onSelectFeatured }: HeroSectionProp
                 ) : (
                   <div className="w-full h-full flex flex-col items-center justify-center p-3 bg-gradient-to-br from-[#FFF1EE] to-[#E8F6FF] text-center">
                     <span className="font-mono text-xs font-bold text-zinc-700">#{art.paddedId}</span>
-                    <span className="font-display text-xs font-bold text-zinc-900 mt-1">{art.title}</span>
                   </div>
                 )}
                 <span

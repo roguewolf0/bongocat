@@ -129,7 +129,7 @@ export function NftModal({
               {!imgError ? (
                 <img
                   src={item.imageUrl}
-                  alt={`${item.title} (#${item.paddedId})`}
+                  alt={`BongoCat #${item.paddedId}`}
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
                   className="w-full h-full object-cover"
@@ -137,9 +137,6 @@ export function NftModal({
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#FFF1EE] to-[#E8F6FF] text-center">
                   <span className="font-mono text-sm font-bold text-zinc-700">#{item.paddedId}</span>
-                  <span className="font-display text-xl font-bold text-zinc-900 mt-1">
-                    {item.title}
-                  </span>
                 </div>
               )}
             </div>
@@ -152,7 +149,7 @@ export function NftModal({
                 id="nft-modal-title"
                 className="font-display text-2xl sm:text-3xl font-extrabold text-zinc-900 tracking-tight"
               >
-                {item.title}
+                {`BongoCat #${item.paddedId}`}
               </h2>
             </div>
 

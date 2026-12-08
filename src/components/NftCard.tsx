@@ -20,14 +20,14 @@ export function NftCard({ item, onSelect }: NftCardProps) {
     <button
       type="button"
       onClick={() => onSelect(item)}
-      aria-label={`View #${item.paddedId} ${item.title}`}
+      aria-label={`View BongoCat #${item.paddedId}`}
       className="group w-full text-left bg-white rounded-2xl border-2 border-zinc-900 overflow-hidden shadow-[3px_3px_0px_#18181B] hover:-translate-y-1 hover:shadow-[5px_5px_0px_#18181B] active:translate-y-0 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5E5B] flex flex-col"
     >
       <div className="relative w-full aspect-square bg-zinc-100 border-b-2 border-zinc-900 overflow-hidden">
         {!imgError ? (
           <img
             src={item.imageUrl}
-            alt={`${item.title} (#${item.paddedId})`}
+            alt={`BongoCat #${item.paddedId}`}
             loading="lazy"
             decoding="async"
             referrerPolicy="no-referrer"
@@ -41,9 +41,6 @@ export function NftCard({ item, onSelect }: NftCardProps) {
             }`}
           >
             <span className="font-mono text-xs font-bold text-zinc-700">#{item.paddedId}</span>
-            <span className="font-display text-sm font-bold text-zinc-900 text-center mt-1">
-              {item.title}
-            </span>
           </div>
         )}
       </div>
@@ -55,9 +52,6 @@ export function NftCard({ item, onSelect }: NftCardProps) {
           </span>
         </div>
 
-        <h3 className="font-display text-sm sm:text-base font-bold text-zinc-900 truncate">
-          {item.title}
-        </h3>
       </div>
     </button>
   );
